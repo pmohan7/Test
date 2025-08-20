@@ -7,4 +7,5 @@ entity Customers {
         city       : String(50);
         email      : String(50);
         country    : String(50);
+        gender     : String(10);
 }
